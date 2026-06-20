@@ -30,7 +30,7 @@ def medium_tree() -> GameTree:
     """
     Returns a medium-sized tree where Alpha-Beta can prune branches.
 
-    Expected result: 6
+    Expected result: 7
     """
     return [
         [[3, 5], [6, 9]],
@@ -43,7 +43,7 @@ def ordered_tree_for_pruning() -> GameTree:
     """
     Tree intentionally ordered to help Alpha-Beta prune more effectively.
 
-    Expected result: 10
+    Expected result: 8
     """
     return [
         [[10, 9], [8, 7]],
